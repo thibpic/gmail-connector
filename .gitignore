@@ -1,7 +1,6 @@
 # Secrets & tokens — NEVER commit
 credentials.json
 tokens/
-*.json
 
 # macOS
 .DS_Store
@@ -13,8 +12,10 @@ __pycache__/
 .venv/
 venv/
 
-# Claude dev artifacts
-.claude/
+# Claude dev artifacts — sessions contiennent des tokens OAuth sensibles
+.claude/projects/
+.claude/backups/
+.claude/shell-snapshots/
 audit.jsonl
 outputs/
 shim-lib/
