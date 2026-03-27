@@ -1,0 +1,22 @@
+# Secrets & tokens — NEVER commit
+credentials.json
+tokens/
+*.json
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Claude dev artifacts
+.claude/
+audit.jsonl
+outputs/
+shim-lib/
+shim-perm/
+uploads/
